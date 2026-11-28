@@ -33,7 +33,7 @@
 <text x="48" y="206" class="mono" font-size="12" font-weight="600" letter-spacing="1.4" fill="#5B5770">SPEAKS</text>
 <text x="150" y="206" class="sans" font-size="16.5" font-weight="600" fill="#15131F">English, Español</text>
 <text x="48" y="238" class="mono" font-size="12" font-weight="600" letter-spacing="1.4" fill="#5B5770">PARTY</text>
-<text x="150" y="238" class="sans" font-size="16.5" font-weight="600" fill="#15131F">Thunder (a very good cat)</text>
+<text x="150" y="238" class="sans" font-size="16.5" font-weight="600" fill="#15131F">Thunder, my daughter (she’s a cat)</text>
 <text x="500" y="110" class="mono" font-size="12.5" font-weight="500" fill="#5B5770">curiosity</text>
 <rect x="640" y="99" width="220" height="12" rx="6" fill="#EFEDF6"/>
 <rect class="bar fb" x="640" y="99" width="202.4" height="12" rx="6" fill="#2E9E8A" style="animation-delay:0.20s"/>

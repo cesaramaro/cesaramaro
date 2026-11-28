@@ -6,16 +6,14 @@
 </a>
 
 <p align="center">
-  <img src="assets/icons/site.svg" width="16" height="16" alt="" align="center">&nbsp;<a href="https://cesaramaro.co"><b>cesaramaro.co</b></a>
-  &nbsp;·&nbsp;
-  <img src="assets/icons/linkedin.svg" width="16" height="16" alt="" align="center">&nbsp;<a href="https://www.linkedin.com/in/cesar-amaro">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <img src="assets/icons/cat-mail.svg" width="16" height="16" alt="" align="center">&nbsp;<a href="mailto:contact@cesaramaro.co">contact@cesaramaro.co</a>
+  <a href="https://cesaramaro.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" alt="cesaramaro.co" height="36"></picture></a>
+  <a href="https://www.linkedin.com/in/cesar-amaro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" height="36"></picture></a>
+  <a href="mailto:contact@cesaramaro.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="contact@cesaramaro.co" height="36"></picture></a>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-dark.svg">
-  <img src="assets/sheet-light.svg" alt="Character sheet. Class: Software Engineer II. Guild: CoStar Group. Academy: UPR Mayagüez. Speaks English and Español. Party: Thunder, a very good cat. Inventory: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Figma, Flutter, ASP.NET, SQL Server, Git, Vercel." width="100%">
+  <img src="assets/sheet-light.svg" alt="Character sheet. Class: Software Engineer II. Guild: CoStar Group. Academy: UPR Mayagüez. Speaks English and Español. Party: Thunder, my daughter (she’s a cat). Inventory: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Figma, Flutter, ASP.NET, SQL Server, Git, Vercel." width="100%">
 </picture>
 
 ### 🗺️ side quests

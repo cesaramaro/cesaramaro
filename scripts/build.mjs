@@ -131,7 +131,7 @@ const sheet = (name) => {
     ["guild", "CoStar Group"],
     ["academy", "UPR Mayagüez"],
     ["speaks", "English, Español"],
-    ["party", "Thunder (a very good cat)"],
+    ["party", "Thunder, my daughter (she’s a cat)"],
   ];
   const stats = [
     ["curiosity", 0.92, e[0]],
@@ -212,8 +212,31 @@ ${chips
 `;
 };
 
+/** A link pill: icon + label, so the two always line up (inline images in GitHub
+ *  markdown don't align reliably with text). Monospace, so the width is predictable. */
+const icon = (file) =>
+  readFileSync(join(here, "..", "assets", "icons", file), "utf8")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<svg[^>]*viewBox="([^"]+)"[^>]*>/, (_, vb) => `<svg viewBox="${vb}" x="14" y="9" width="18" height="18">`);
+const pills = [
+  { id: "site", file: "site.svg", label: "cesaramaro.co" },
+  { id: "linkedin", file: "linkedin.svg", label: "LinkedIn" },
+  { id: "email", file: "cat-mail.svg", label: "contact@cesaramaro.co" },
+];
+const pill = (p, name) => {
+  const t = themes[name];
+  const w = Math.round(44 + p.label.length * 8.15 + 12);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="36" viewBox="0 0 ${w} 36" role="img" aria-label="${esc(p.label)}">
+<rect x=".75" y=".75" width="${w - 1.5}" height="34.5" rx="17.25" fill="${t.surface}" stroke="${t.line}" stroke-width="1.5"/>
+${icon(p.file)}
+<text x="42" y="22.5" font-family="${MONO}" font-size="13.5" font-weight="600" fill="${t.fg}">${esc(p.label)}</text>
+</svg>
+`;
+};
+
 for (const name of ["light", "dark"]) {
   writeFileSync(join(out, `hello-${name}.svg`), banner(name));
   writeFileSync(join(out, `sheet-${name}.svg`), sheet(name));
+  for (const p of pills) writeFileSync(join(out, `link-${p.id}-${name}.svg`), pill(p, name));
 }
 console.log("wrote", out);
