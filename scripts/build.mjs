@@ -44,19 +44,22 @@ const thunder = (t) => {
   const edge = dark ? ` stroke="${t.catEdge}" stroke-width="1.5" stroke-linejoin="round"` : "";
   // Lines between legs, haunch and body, so the shapes read on black fur.
   const fold = ` stroke="${dark ? t.catEdge : "#3A3742"}" stroke-width="1.3" stroke-linejoin="round"`;
-  const tail = "M100 174 C 130 180, 150 162, 142 128";
+  const tail = "M90 173 C 120 180, 142 164, 136 132";
   return `
+<g transform="translate(64 178) scale(1.06 .8) translate(-64 -178)">
 <g class="tail fb">
 ${dark ? `<path d="${tail}" fill="none" stroke="${t.catEdge}" stroke-width="13" stroke-linecap="round"/>` : ""}
 <path d="${tail}" fill="none" stroke="${cat.fur}" stroke-width="10" stroke-linecap="round"/>
 </g>
-<path d="M46 70 C 34 98, 24 132, 26 158 C 28 176, 46 181, 66 181 C 90 181, 108 174, 108 154 C 107 128, 94 98, 84 70 Z" fill="${cat.fur}"${edge}/>
-<ellipse cx="93" cy="155" rx="17" ry="24" fill="${cat.fur}"${fold}/>
-<path d="M45 112 C 44 140, 44 160, 45 176 L 83 176 C 84 160, 84 140, 83 112 Z" fill="${cat.fur}"/>
-<path d="M45 120 C 44 140, 44 160, 45 176 M83 120 C 84 140, 84 160, 83 176 M64 128 L64 176" fill="none"${fold}/>
-<path d="M47 76 C 44 100, 52 122, 64 136 C 76 122, 84 100, 81 76 C 72 84, 56 84, 47 76 Z" fill="${cat.cream}"/>
-<path d="M44.5 166 C 46 162, 60 162, 61.5 166 L 62 172 C 62 178, 44 178, 44 172 Z" fill="${cat.cream}"/>
-<path d="M66.5 166 C 68 162, 82 162, 83.5 166 L 84 172 C 84 178, 66 178, 66 172 Z" fill="${cat.cream}"/>
+<path d="M48 70 C 41 96, 36 128, 37 154 C 38 172, 49 178, 64 178 C 80 178, 93 172, 93 154 C 93 128, 88 96, 80 70 Z" fill="${cat.fur}"${edge}/>
+<ellipse cx="87" cy="160" rx="11" ry="16" fill="${cat.fur}"${fold}/>
+<path d="M49 112 C 48 140, 48 160, 49 175 L 79 175 C 80 160, 80 140, 79 112 Z" fill="${cat.fur}"/>
+<path d="M49 120 C 48 140, 48 160, 49 175 M79 120 C 80 140, 80 160, 79 175 M64 128 L64 175" fill="none"${fold}/>
+<path d="M49 76 C 47 100, 53 122, 64 134 C 75 122, 81 100, 79 76 C 71 84, 57 84, 49 76 Z" fill="${cat.cream}"/>
+<path d="M48.5 166 C 50 162, 61 162, 62.5 166 L 63 171 C 63 177, 48 177, 48 171 Z" fill="${cat.cream}"/>
+<path d="M65.5 166 C 67 162, 78 162, 79.5 166 L 80 171 C 80 177, 65 177, 65 171 Z" fill="${cat.cream}"/>
+</g>
+<g transform="translate(0 20)">
 <g${edge}>
   <path d="M35 42 L28 -2 L60 22 Z" fill="${cat.fur}"/>
   <path d="M93 42 L100 -2 L68 22 Z" fill="${cat.fur}"/>
@@ -76,7 +79,7 @@ ${dark ? `<path d="${tail}" fill="none" stroke="${t.catEdge}" stroke-width="13" 
   <path d="M84 63 C 98 59, 110 59, 123 62"/><path d="M84 66 C 98 66, 110 68, 121 72"/>
 </g>
 <path class="heart h1 fb" d="M0 3 C0 -1 6 -1 6 3 C6 -1 12 -1 12 3 C12 7 6 10 6 12 C6 10 0 7 0 3Z" transform="translate(106 10)" fill="${cat.blush}"/>
-<path class="heart h2 fb" d="M0 3 C0 -1 6 -1 6 3 C6 -1 12 -1 12 3 C12 7 6 10 6 12 C6 10 0 7 0 3Z" transform="translate(120 26) scale(.75)" fill="${eras.light[2]}"/>`;
+<path class="heart h2 fb" d="M0 3 C0 -1 6 -1 6 3 C6 -1 12 -1 12 3 C12 7 6 10 6 12 C6 10 0 7 0 3Z" transform="translate(120 26) scale(.75)" fill="${eras.light[2]}"/></g>`;
 };
 
 const banner = (name) => {
@@ -124,10 +127,10 @@ ${e.map((c, i) => `<rect class="fb" x="${(i * seg).toFixed(2)}" y="0" width="${(
 <text x="52" y="188" class="display" font-size="88" letter-spacing="-1.6" fill="${t.fg}">hi, I’m césar<tspan class="period" fill="${e[3]}">.</tspan></text>
 <text x="58" y="234" class="sans" font-size="19" fill="${t.muted}">I like solving problems and learning something new along the way.</text>
 <text x="58" y="268" class="mono" font-size="13" fill="${t.muted}" opacity=".8">en · es  ✦  cesaramaro.co</text>
-<g class="bubble">
+<g transform="translate(0 16)"><g class="bubble">
   <path d="M700 46 h220 a14 14 0 0 1 14 14 v20 a14 14 0 0 1 -14 14 h-58 l-12 12 l-4 -12 h-146 a14 14 0 0 1 -14 -14 v-20 a14 14 0 0 1 14 -14 z" fill="${t.fg}"/>
   ${lines.map((l, i) => `<text class="say say${i} sans" x="810" y="75.5" text-anchor="middle" font-size="15" font-weight="650" fill="${t.bg}">${esc(l)}</text>`).join("\n  ")}
-</g>
+</g></g>
 <g transform="translate(790 112)"><g class="cat fb">${thunder(t)}</g></g>
 </svg>
 `;
