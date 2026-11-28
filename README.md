@@ -18,7 +18,7 @@
 
 ### 🗺️ side quests
 
-- 🌈 **[cesaramaro.co](https://cesaramaro.co)**: my corner of the internet. Pick an era to repaint it, spin a 3D handheld, and meet Thunder, a cat who follows your cursor around (and naps if you ignore her).
+- 🌈 **[cesaramaro.co](https://cesaramaro.co)**: my portfolio, with more easter eggs than it needs. Pick an era to repaint it, spin a 3D handheld, and meet Thunder, a cat who follows your cursor around (and naps if you ignore her).
 - 🎮 **[nerf this](https://github.com/cesaramaro/leaguestats)**: League of Legends player stats, built with Next.js.
 - 👾 **Old-school Java games** from college, our own takes on [MegaMan](https://github.com/cesaramaro/MegaMan), [Minesweeper](https://github.com/cesaramaro/Minesweeper) and [2D-Magika](https://github.com/cesaramaro/2D-Magika).
 
