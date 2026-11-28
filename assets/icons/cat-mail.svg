@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- An envelope with cat ears: mail goes to Thunder first. -->
+  <path d="M3.5 9.5 L4.6 2.6 L10 7.5 Z" fill="#C8102E" stroke="#C8102E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M20.5 9.5 L19.4 2.6 L14 7.5 Z" fill="#C8102E" stroke="#C8102E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M5.4 6.6 L5.9 4.4 L7.6 6 Z" fill="#F4A6C8"/>
+  <path d="M18.6 6.6 L18.1 4.4 L16.4 6 Z" fill="#F4A6C8"/>
+  <rect x="2" y="7" width="20" height="14.5" rx="3.2" fill="#C8102E"/>
+  <path d="M3.6 9.4 L12 15.2 L20.4 9.4" fill="none" stroke="#F7F5F2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
