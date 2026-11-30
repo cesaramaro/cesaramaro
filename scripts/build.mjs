@@ -42,7 +42,7 @@ ${css}
 const thunder = (t) => {
   const dark = t.catEdge !== "none";
   const edge = dark ? ` stroke="${t.catEdge}" stroke-width="1.5" stroke-linejoin="round"` : "";
-  // Lines between legs, haunch and body, so the shapes read on black fur.
+  // Lines between legs and body, so the shapes read on black fur.
   const fold = ` stroke="${dark ? t.catEdge : "#3A3742"}" stroke-width="1.3" stroke-linejoin="round"`;
   const tail = "M90 173 C 120 180, 142 164, 136 132";
   return `
@@ -52,7 +52,6 @@ ${dark ? `<path d="${tail}" fill="none" stroke="${t.catEdge}" stroke-width="13" 
 <path d="${tail}" fill="none" stroke="${cat.fur}" stroke-width="10" stroke-linecap="round"/>
 </g>
 <path d="M48 70 C 41 96, 36 128, 37 154 C 38 172, 49 178, 64 178 C 80 178, 93 172, 93 154 C 93 128, 88 96, 80 70 Z" fill="${cat.fur}"${edge}/>
-<ellipse cx="87" cy="160" rx="11" ry="16" fill="${cat.fur}"${fold}/>
 <path d="M49 112 C 48 140, 48 160, 49 175 L 79 175 C 80 160, 80 140, 79 112 Z" fill="${cat.fur}"/>
 <path d="M49 120 C 48 140, 48 160, 49 175 M79 120 C 80 140, 80 160, 79 175 M64 128 L64 175" fill="none"${fold}/>
 <path d="M49 76 C 47 100, 53 122, 64 134 C 75 122, 81 100, 79 76 C 71 84, 57 84, 49 76 Z" fill="${cat.cream}"/>
