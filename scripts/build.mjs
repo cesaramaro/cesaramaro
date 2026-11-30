@@ -125,7 +125,7 @@ ${e.map((c, i) => `<rect class="fb" x="${(i * seg).toFixed(2)}" y="0" width="${(
   <text x="20" y="0" class="mono" font-size="14.5" font-weight="500" fill="${t.muted}" letter-spacing=".4">software engineer II @ costar group</text>
 </g>
 <text x="52" y="188" class="display" font-size="88" letter-spacing="-1.6" fill="${t.fg}">hi, I’m césar<tspan class="period" fill="${e[3]}">.</tspan></text>
-<text x="58" y="234" class="sans" font-size="19" fill="${t.muted}">I like solving problems and learning something new along the way.</text>
+<text x="58" y="234" class="sans" font-size="19" fill="${t.muted}">full-stack software engineer who sweats the small details. Thunder handles QA.</text>
 <text x="58" y="268" class="mono" font-size="13" fill="${t.muted}" opacity=".8">en · es  ✦  cesaramaro.co</text>
 <g transform="translate(0 16)"><g class="bubble">
   <path d="M700 46 h220 a14 14 0 0 1 14 14 v20 a14 14 0 0 1 -14 14 h-58 l-12 12 l-4 -12 h-146 a14 14 0 0 1 -14 -14 v-20 a14 14 0 0 1 14 -14 z" fill="${t.fg}"/>
